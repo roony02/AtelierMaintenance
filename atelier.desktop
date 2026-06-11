@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=Atelier Congo
+Comment=Gestion atelier réparation
+Exec=xdg-open http://localhost/atelier/
+Icon=dirbuster
+Terminal=false
+Type=Application
+Categories=Office;
+StartupNotify=false
+Path=
+
